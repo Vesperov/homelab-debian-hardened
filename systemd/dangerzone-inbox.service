@@ -1,0 +1,15 @@
+[Unit]
+Description=Dangerzone Document Sanitization Processing Service
+After=network.target local-fs.target
+
+[Service]
+Type=oneshot
+User=studis
+Group=studis
+WorkingDirectory=/home/studis
+ExecStart=/usr/local/bin/dangerzone-watch-process.sh
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

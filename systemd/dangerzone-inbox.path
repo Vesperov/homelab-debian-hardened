@@ -1,0 +1,9 @@
+[Unit]
+Description=Watch Dangerzone Inbox Folder for New Untrusted Documents
+
+[Path]
+PathModified=/home/studis/syncthing/inbox
+Unit=dangerzone-inbox.service
+
+[Install]
+WantedBy=multi-user.target
