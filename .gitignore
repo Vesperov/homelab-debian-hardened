@@ -1,5 +1,52 @@
+# ==========================================
+# Homelab Repository .gitignore
+# Security & Privacy Hardened Template
+# ==========================================
+
+# 1. Environment & Secrets (NEVER COMMIT SECRETS)
 .env
-*.log
-*.tmp
-.syncthing.*
+.env.*
+*.env
 *.secret
+*.pem
+*.key
+*.crt
+*.pfx
+*.p12
+id_rsa
+id_ed25519
+known_hosts
+
+# 2. Application & System Logs
+*.log
+logs/
+*.log.*
+
+# 3. Local Data & Database Storage
+data/
+*.db
+*.sqlite
+*.sqlite3
+portainer_data/
+kuma_data/
+navidrome_data/
+
+# 4. Syncthing Internal & Sync State Files
+.syncthing.*
+~syncthing~*
+*.tmp
+
+# 5. OS & Editor Specific Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 6. Dangerzone & Podman Local Transient Artifacts
+*.dangerzone
+tmp/
+scratch/
+systemd/override.conf
