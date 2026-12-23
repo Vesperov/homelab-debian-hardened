@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+export PODMAN_SYSTEMD_PYTHON=1
+export CONTAINER_ENGINE=podman
+
+exec /usr/bin/dangerzone-cli --container-engine podman --cgroup-manager cgroupfs "$@"
